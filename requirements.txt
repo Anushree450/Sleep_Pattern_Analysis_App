@@ -1,0 +1,8 @@
+streamlit
+tensorflow
+mne
+numpy
+scikit-learn
+joblib
+matplotlib
+pandas
